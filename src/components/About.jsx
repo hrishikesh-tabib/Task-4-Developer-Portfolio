@@ -16,9 +16,11 @@ export default function About() {
                         />
                         <Box>
                             <Text fontSize="lg">
-                                Hello! I'm a passionate developer with a strong interest in building modern web applications.
-                                With a background in Node.js and Express, I'm now diving deep into the React ecosystem with Chakra UI.
-                                I love learning new technologies and solving real-world problems.
+                                Hey, I'm Hrishikesh-student, developer and builder! I'm currently a First Year student at IIT Madras and a core member of the tech team at E-Cell WMO.
+                                My coding journey started in the "engine room"—building robust backends with Node.js, Express, and MongoDB.
+                                I loved the logic, but I realized I wanted to build things people can actually see and interact with.
+                                Right now, I'm bridging that gap by mastering React and Chakra UI.
+                                The goal? To become a complete Full-Stack developer who can handle everything from the database architecture to the pixel-perfect design.
                             </Text>
                         </Box>
                     </Flex>
